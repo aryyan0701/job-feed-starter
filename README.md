@@ -112,4 +112,7 @@ The production bundle is output to `frontend/dist/`.
 
 ## Deployment
 
-Deployment is currently **pending**. The `frontend/` directory is configured as a standard Vite static application ready for Vercel (with the Vercel Root Directory set to `frontend`).
+Deployed on **Vercel** (with Root Directory set to `frontend`):
+
+- **Live Application:** https://job-feed-starter-sandy.vercel.app
+- **GitHub Repository:** https://github.com/aryyan0701/job-feed-starter
