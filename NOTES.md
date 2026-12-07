@@ -1,0 +1,4 @@
+- **What broke:** `normalize_city` and `dedupe` in `jobfeed/feed.py` were case-sensitive, and `min_years` picked the wrong number from ranges like `0-2 yrs` and `1-3 years`.
+- **What changed (Python):** Used `.casefold()` and `.strip()` in `normalize_city` and `dedupe`, and `min(map(int, nums))` in `min_years`; all 3 tests in `tests/test_feed.py` pass.
+- **What changed (Frontend):** Added `scripts/generate_jobs.py` to export 164 newest-first fresher jobs from the supplied assessment sample dataset (`data/jobs.json`) via `fresher_feed()` to `frontend/public/jobs.json`, and built **Pehla Kadam** (React, Vite, Tailwind CSS) with search, city filtering, and pagination.
+- **What was discarded:** Did not implement the Backend HTTP API track, avoided duplicating Python eligibility/city/dedupe logic in JavaScript, and omitted external state, routing, or UI libraries.
